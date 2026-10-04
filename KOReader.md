@@ -76,7 +76,8 @@ return {--do NOT change this line
         ["inverse_reading_order"] = true, -- Enable RTL reading mode by default
         ["kopt_page_scroll"] = 0,
         ["kopt_trim_page"] = 3,
-        ["kopt_page_margin"] = 0
+        ["kopt_page_margin"] = 0,
+        ["kopt_zoom_mode_type"] = 0
     },
 }--do NOT change this line
 ```
