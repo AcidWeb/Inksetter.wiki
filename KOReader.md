@@ -1,3 +1,10 @@
+## Metadata
+
+By default KOReader don't know how to parse `ComicInfo.xml` embeded in Inksetter output.  
+Third-party plugin is required: [comicmeta.koplugin](https://github.com/KORComic/comicmeta.koplugin)
+
+## Settings
+
 To properly read CBZ files created by Inksetter in KOReader, two conditions must be met:
 
 * The entire screen must be available for the content.
