@@ -3,7 +3,11 @@
 By default KOReader don't know how to parse `ComicInfo.xml` embeded in Inksetter output.  
 Third-party plugin is required: [comicmeta.koplugin](https://github.com/KORComic/comicmeta.koplugin)
 
-## Settings
+## OPDS-PSE
+The built-in OPDS-PSE reader is mediocre. I recommend using: [Meguru](https://github.com/Craftwork2720/meguru)  
+Using it requires a configuration similar to that of the default KOReader reader. See below.
+
+## Reader Settings
 
 To properly read CBZ files created by Inksetter in KOReader, two conditions must be met:
 
