@@ -12,6 +12,6 @@ This approach has several significant limitations:
 
 * The panel reflow is so aggressive that it may distort the author’s original vision.
 
-Please also keep in mind the limitations of Kaleido 3 screens. They offer only half the resolution of a black-and-white layer, and despite the optimizations implemented in Inksetter, colors will appear significantly muted compared to LCD screens.
+Please also keep in mind the limitations of Kaleido 3 screens. Color layer offer only half the resolution of a black-and-white one, and despite the optimizations implemented in Inksetter, colors will appear significantly muted compared to LCD screens.
 
 Additionally, when using KOReader, the [[configuration rules|KOReader]] that apply to reading “regular” content also apply. The resulting files should **not** be read in Continuous mode.
