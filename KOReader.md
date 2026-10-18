@@ -23,23 +23,29 @@ This requires a specific configuration of the reader:
 
 **Page Crop** - none
 
-<img width="636" height="260" alt="image" src="https://github.com/user-attachments/assets/0fe57412-da5e-439c-a377-a0ef63fca4f0" />
+<img width="636" height="259" src="https://github.com/user-attachments/assets/d323f024-1d33-4d86-8eda-91aefead17cb" />
 
 **Margin** - 0  
 
-<img width="393" height="453" alt="image" src="https://github.com/user-attachments/assets/4fa5b3ce-5e99-4d3b-8fe1-c56a26019262" />
+<img width="393" height="453" src="https://github.com/user-attachments/assets/4fa5b3ce-5e99-4d3b-8fe1-c56a26019262" />
 
 **Fit** - width
 
-<img width="636" height="261" alt="image" src="https://github.com/user-attachments/assets/bde90e3f-e389-4619-9dd8-9a499b16f802" />
+<img width="636" height="261" src="https://github.com/user-attachments/assets/466a3b65-dec3-4d20-bf6d-4b8114e749e9" />
 
 **View Mode** - page
 
-<img width="636" height="316" alt="image" src="https://github.com/user-attachments/assets/70093a04-953e-477c-892a-69da8454918e" />
+<img width="636" height="316" src="https://github.com/user-attachments/assets/ebc19f7a-82f6-4d80-ac7a-5b5e0f218d4f" />
 
-The remaining options can be left at their default settings after ensuring that all options in the “Additional Effects” tab are disabled:
+**Dithering** - On color devices with a Kaleido 3 screen it **must** be ON. On other devices, it should be OFF.
 
-<img width="636" height="473" alt="image" src="https://github.com/user-attachments/assets/fc82e14b-1104-44f6-8b5f-ef52e9d06af2" />
+<img width="636" height="473" src="https://github.com/user-attachments/assets/7c3bf02b-03c6-4ea8-9229-a0910b5af367" />
+
+### Refresh rate
+
+Often (especially with color content), the screen needs to refresh on every page turn to eliminate ghosting. You can configure this in the top menu: `Gear icon -> Screen -> E-ink settings -> Full refresh rate -> Every page.`
+
+Alternatively, if you don’t want to change this globally, you can set a specific gesture that triggers a page turn with a full refresh.
 
 ### Persistent configuration
 
@@ -88,7 +94,8 @@ return {--do NOT change this line
         ["kopt_page_scroll"] = 0,
         ["kopt_trim_page"] = 3,
         ["kopt_page_margin"] = 0,
-        ["kopt_zoom_mode_type"] = 0
+        ["kopt_zoom_mode_type"] = 0,
+        ["kopt_hw_dithering"] = 0 -- Change to 1 on color device
     },
 }--do NOT change this line
 ```
