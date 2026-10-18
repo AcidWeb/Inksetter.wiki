@@ -43,9 +43,9 @@ This requires a specific configuration of the reader:
 
 ### Refresh rate
 
-Often (especially with color content), the screen needs to refresh on every page turn to eliminate ghosting. You can configure this in the top menu: `Gear icon -> Screen -> E-ink settings -> Full refresh rate -> Every page.`
+Often (especially with color content), the screen needs to refresh on every page turn to eliminate ghosting. It can configured in the top menu: `Gear icon -> Screen -> E-ink settings -> Full refresh rate -> Every page.`
 
-Alternatively, if you don’t want to change this globally, you can set a specific gesture that triggers a page turn with a full refresh.
+Alternatively, if changing this setting globally is not desirable, a specific gesture that triggers a page turn with a full refresh can be set.
 
 ### Persistent configuration
 
