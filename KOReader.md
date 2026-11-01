@@ -94,7 +94,7 @@ return {--do NOT change this line
         ["kopt_page_scroll"] = 0,
         ["kopt_trim_page"] = 3,
         ["kopt_page_margin"] = 0,
-        ["kopt_zoom_mode_type"] = 0,
+        ["kopt_zoom_mode_type"] = 1,
         ["kopt_hw_dithering"] = 0 -- Change to 1 on color device
     },
 }--do NOT change this line
